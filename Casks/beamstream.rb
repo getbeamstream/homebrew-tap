@@ -1,6 +1,6 @@
 cask "beamstream" do
-  version "0.1.2"
-  sha256 "5c8fc544550e2609b903405b32a8cf105fc9139868ac906d04ca8a5458c0e7bf"
+  version "0.1.0"
+  sha256 "683a87108a39fc393e837268af583e609a7b09f7bcc8a10df5fa27e8287cd999"
 
   url "https://github.com/getbeamstream/beamstream/releases/download/v#{version}/Beamstream.zip"
   name "Beamstream"
